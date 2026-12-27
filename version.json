@@ -1,8 +1,8 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apkUrl": "https://github.com/shahajariajiku/prescription-pad/releases/download/v2.0/prescription-pad10.apk",
-  "notesEn": "In-app update checker added.",
-  "notesBn": "অ্যাপে আপডেট চেকার যোগ হয়েছে।",
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apkUrl": "https://github.com/shahajariajiku/prescription-pad/releases/download/v2.1/prescription-pad11.apk",
+  "notesEn": "Automatic updates — no link entry needed.",
+  "notesBn": "অটোমেটিক আপডেট — কোনো লিংক দেওয়ার দরকার নেই।",
   "mandatory": false
 }
